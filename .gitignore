@@ -1,0 +1,4 @@
+# your own settings and build output
+config*.json
+!config.example.json
+dist/

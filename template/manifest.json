@@ -1,0 +1,42 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/teams/v1.29/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.29",
+  "version": "{{VERSION}}",
+  "id": "{{APP_ID}}",
+  "developer": {
+    "name": "{{PUBLISHER}}",
+    "websiteUrl": "{{WEBSITE_URL}}",
+    "privacyUrl": "{{PRIVACY_URL}}",
+    "termsOfUseUrl": "{{TERMS_URL}}"
+  },
+  "name": {
+    "short": "{{NAME_SHORT}}",
+    "full": "{{NAME_FULL}}"
+  },
+  "description": {
+    "short": "MOCO-Daten in Cowork abfragen und auswerten",
+    "full": "Verbindet Copilot Cowork mit dem MOCO-Account von {{COMPANY}} über den offiziellen MOCO-MCP-Server: Projektbudgets, Rentabilität, Auslastung und Planung, erfasste Zeiten, Rechnungen, Ausgaben, Firmen, Kontakte, Leads und Angebote. Jede Person meldet sich mit ihrem eigenen MOCO-Login an."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#1F4E79",
+  "agentSkills": [
+    {
+      "folder": "./skills/moco-auswertungen"
+    }
+  ],
+  "agentConnectors": [
+    {
+      "id": "moco",
+      "displayName": "MOCO",
+      "description": "Offizieller MOCO-MCP-Server von {{COMPANY}} ({{ACCOUNT}}.mocoapp.com): Projekte, Zeiterfassung, Planung, Rechnungen, Ausgaben, Firmen, Kontakte, Leads und Angebote. Anmeldung mit dem persönlichen MOCO-Login; es gelten die MOCO-Berechtigungen der jeweiligen Person.",
+      "toolSource": {
+        "remoteMcpServer": {
+          "mcpServerUrl": "https://{{ACCOUNT}}.mocoapp.com/mcp"
+        }
+      }
+    }
+  ]
+}

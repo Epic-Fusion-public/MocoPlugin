@@ -1,0 +1,13 @@
+{
+  "account": "<your MOCO subdomain, e.g. mycompany for mycompany.mocoapp.com>",
+  "company": "<company name used in texts, e.g. Muster>",
+  "publisher": "<legal publisher name, e.g. Muster AG>",
+  "nameShort": "MOCO",
+  "nameFull": "MOCO für Copilot Cowork",
+  "version": "1.0.0",
+  "websiteUrl": "<https://your-website>",
+  "privacyUrl": "<https://your-website/privacy>",
+  "termsUrl": "<https://your-website/terms>",
+  "appId": "",
+  "iconDir": ""
+}
